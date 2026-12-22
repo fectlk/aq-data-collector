@@ -767,3 +767,26 @@ collected_at,observed_at,province,query_city,iq_city,iq_state,lat,lon,us_aqi,mai
 2026-12-22T08:11:17+05:30,2026-12-22T07:30,Western,Gampaha,Gampaha,Western,7.0897,79.9925,155,p2,23,87,1.67,1011
 2026-12-22T08:11:17+05:30,2026-12-22T07:30,Western,Negombo,Negombo,Western,7.2083,79.8358,162,p2,25,76,8.33,1013
 2026-12-22T08:11:17+05:30,2026-12-22T07:30,Western,Nugegoda,Nugegoda,Western,6.87485,79.89345,110,p2,23,87,3.33,1012
+2026-12-22T15:45:36+05:30,2026-12-22T09:30,Eastern Province,Ampara,Ampara,Eastern Province,7.29754,81.68202,154,p2,27,71,4.17,1010
+2026-12-22T15:45:36+05:30,2026-12-22T14:30,Eastern Province,Batticaloa,Batticaloa,Eastern Province,7.7102,81.6924,128,p2,27,70,4.17,1012
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Eastern Province,Trincomalee,Trincomalee,Eastern Province,8.5711,81.2335,134,p2,27,67,4.44,1011
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,North Central,Anuradhapura,Anuradhapura,North Central,8.31223,80.41306,123,p2,29,55,2.78,1010
+2026-12-22T15:45:36+05:30,2026-12-22T14:30,North Central,Polonnaruwa,Polonnaruwa,North Central,7.93965,81.00274,133,p2,28,65,1.94,1009
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,North Western,Chilaw,Chilaw,North Western,7.57583,79.79528,163,p2,29,67,6.67,1010
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,North Western,Kurunegala,Kurunegala,North Western,7.4863,80.3623,134,p2,29,74,1.39,1002
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,North Western,Puttalam,Puttalam,North Western,8.0362,79.8283,131,p2,28,67,6.11,1010
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Northern Province,Adampan,Adampan,Northern Province,8.94044,80.00055,90,p2,30,44,5.83,1009
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Northern Province,Jaffna,Jaffna,Northern Province,9.66845,80.00742,111,p2,27,65,5.56,1011
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Northern Province,Kilinochchi,Kilinochchi,Northern Province,9.3961,80.3982,137,p2,28,61,5,1012
+2026-12-22T15:45:36+05:30,2026-12-22T14:30,Northern Province,Mulliyavalai,Mulliyavalai,Northern Province,9.2186,80.7671,115,p2,28,58,3.33,1010
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Sabaragamuwa,Ratnapura,Ratnapura,Sabaragamuwa,6.68278,80.39917,110,p2,28,83,1.11,979
+2026-12-22T15:45:36+05:30,2026-12-22T14:30,Southern,Ambalangoda,Ambalangoda,Southern,6.2355,80.0538,161,p2,28,73,2.78,1010
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Southern,Deniya,Deniya,Southern,6.14041,80.94763,127,p2,28,80,1.94,1010
+2026-12-22T15:45:36+05:30,2026-12-22T14:30,Southern,Galle,Galle,Southern,6.0367,80.217,143,p2,28,74,3.33,1009
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Uva,Ella Town,Ella Town,Uva,6.8756,81.0463,110,p2,23,74,2.22,1040
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Uva,Monaragala,Monaragala,Uva,6.8714,81.3487,133,p2,28,74,3.89,997
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Western,Battaramulla,Battaramulla,Western,6.886626,79.938534,149,p2,29,68,5.28,1011
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Western,Colombo,Colombo,Western,6.909445,79.87534,143,p2,28,68,5.28,1009
+2026-12-22T15:45:36+05:30,2026-12-22T14:30,Western,Gampaha,Gampaha,Western,7.0897,79.9925,138,p2,28,79,1.11,1007
+2026-12-22T15:45:36+05:30,2026-12-22T14:30,Western,Negombo,Negombo,Western,7.2083,79.8358,131,p2,29,73,9.44,1009
+2026-12-22T15:45:36+05:30,2026-12-22T15:30,Western,Nugegoda,Nugegoda,Western,6.87485,79.89345,81,p2,29,68,5.28,1009
