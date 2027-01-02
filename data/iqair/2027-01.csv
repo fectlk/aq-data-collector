@@ -117,3 +117,26 @@ collected_at,observed_at,province,query_city,iq_city,iq_state,lat,lon,us_aqi,mai
 2027-01-02T11:48:49+05:30,2027-01-02T11:30,Western,Gampaha,Gampaha,Western,7.0897,79.9925,86,p2,32,47,2.5,1012
 2027-01-02T11:48:49+05:30,2027-01-02T11:30,Western,Negombo,Negombo,Western,7.2083,79.8358,88,p2,30,62,5.56,1014
 2027-01-02T11:48:49+05:30,2027-01-02T11:30,Western,Nugegoda,Nugegoda,Western,6.87485,79.89345,75,p2,31,55,2.78,1013
+2027-01-02T21:47:48+05:30,2027-01-02T20:30,Central,Nuwara Eliya,Nuwara Eliya,Central,6.97078,80.78286,54,p2,13,99,1.67,1066
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Eastern Province,Ampara,Ampara,Eastern Province,7.29754,81.68202,92,p2,25,83,2.78,1016
+2027-01-02T21:47:48+05:30,2027-01-02T20:30,Eastern Province,Batticaloa,Batticaloa,Eastern Province,7.7102,81.6924,121,p2,27,78,5.28,1017
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Eastern Province,Trincomalee,Trincomalee,Eastern Province,8.5711,81.2335,145,p2,27,77,6.39,1017
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,North Central,Anuradhapura,Anuradhapura,North Central,8.31223,80.41306,124,p2,23,87,2.78,1017
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,North Central,Polonnaruwa,Polonnaruwa,North Central,7.93965,81.00274,129,p2,24,87,1.11,1015
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,North Western,Chilaw,Chilaw,North Western,7.57583,79.79528,151,p2,27,73,9.44,1016
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,North Western,Kurunegala,Kurunegala,North Western,7.4863,80.3623,93,p2,24,86,1.94,1009
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,North Western,Puttalam,Puttalam,North Western,8.0362,79.8283,117,p2,26,77,6.67,1016
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Northern Province,Adampan,Adampan,Northern Province,8.94044,80.00055,99,p2,25,81,3.06,1017
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Northern Province,Jaffna,Jaffna,Northern Province,9.66845,80.00742,111,p2,27,73,5,1018
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Northern Province,Kilinochchi,Kilinochchi,Northern Province,9.3961,80.3982,107,p2,26,74,4.72,1018
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Sabaragamuwa,Ratnapura,Ratnapura,Sabaragamuwa,6.68278,80.39917,155,p2,25,93,0.56,985
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Southern,Ambalangoda,Ambalangoda,Southern,6.2355,80.0538,118,p2,27,85,2.78,1015
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Southern,Deniya,Deniya,Southern,6.14041,80.94763,60,p2,26,72,5,1015
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Southern,Galle,Galle,Southern,6.0367,80.217,75,p2,27,86,1.94,1015
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Uva,Ella Town,Ella Town,Uva,6.8756,81.0463,69,p2,18,89,4.72,1048
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Uva,Monaragala,Monaragala,Uva,6.8714,81.3487,84,p2,24,84,3.61,1003
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Western,Battaramulla,Battaramulla,Western,6.886626,79.938534,99,p2,25,75,4.17,1017
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Western,Colombo,Colombo,Western,6.909445,79.87534,92,p2,26,75,4.17,1015
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Western,Gampaha,Gampaha,Western,7.0897,79.9925,78,p2,25,75,3.06,1013
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Western,Negombo,Negombo,Western,7.2083,79.8358,101,p2,27,71,10.28,1015
+2027-01-02T21:47:48+05:30,2027-01-02T21:30,Western,Nugegoda,Nugegoda,Western,6.87485,79.89345,75,p2,26,75,4.17,1015
